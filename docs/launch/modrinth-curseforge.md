@@ -12,6 +12,7 @@
 - NeoForge: Pixelmon 9.4.2+ *or* Cobblemon 1.8+ (with Kotlin for Forge). Both are optional, but one is needed.
 - Fabric: Cobblemon 1.8+ and Fabric API, both required.
 **Licence:** MPL-2.0
+**Modrinth:** https://modrinth.com/mod/catchclash
 **Source:** https://github.com/WhosThatDeveloper/CatchClash
 **Issues:** https://github.com/WhosThatDeveloper/CatchClash/issues
 

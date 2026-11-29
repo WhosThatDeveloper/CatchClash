@@ -20,6 +20,8 @@ I wanted something that gets a whole server out catching at the same time, so I 
 
 The same jar also works with Cobblemon, on NeoForge or Fabric.
 
-GitHub (download, docs, source): https://github.com/WhosThatDeveloper/CatchClash. It's MPL-2.0.
+Download on Modrinth: https://modrinth.com/mod/catchclash
+
+GitHub (docs, source): https://github.com/WhosThatDeveloper/CatchClash. It's MPL-2.0.
 
 It's an unofficial fan-made addon, not affiliated with or endorsed by the Pixelmon team, Nintendo, Game Freak or The Pokémon Company. Feedback and contest ideas are very welcome!

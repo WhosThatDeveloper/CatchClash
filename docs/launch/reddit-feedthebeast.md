@@ -13,6 +13,8 @@
 
 **Platforms:** one merged jar for NeoForge 21.1 (Pixelmon 9.4.2+ or Cobblemon 1.8+) and Fabric (Cobblemon 1.8+). Forge Config API Port is bundled on Fabric, so it's the same `catchclash-server.toml` on both.
 
-Source and download: https://github.com/WhosThatDeveloper/CatchClash. It's MPL-2.0.
+Download on Modrinth: https://modrinth.com/mod/catchclash
+
+Source: https://github.com/WhosThatDeveloper/CatchClash. It's MPL-2.0.
 
 It's an unofficial addon, not affiliated with Pixelmon, Cobblemon, Nintendo, Game Freak or The Pokémon Company.

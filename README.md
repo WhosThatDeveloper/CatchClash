@@ -1,5 +1,9 @@
 # Catch Clash
 
+[![Modrinth](https://img.shields.io/modrinth/dt/catchclash?logo=modrinth&label=Modrinth&color=00AF5C)](https://modrinth.com/mod/catchclash)
+
+**Download:** [Modrinth](https://modrinth.com/mod/catchclash) · [GitHub releases](https://github.com/WhosThatDeveloper/CatchClash/releases)
+
 ![A live Catch Clash contest and its results, on Pixelmon and on Cobblemon](docs/images/hero.png)
 
 **Works with: Pixelmon · Cobblemon · NeoForge · Fabric**

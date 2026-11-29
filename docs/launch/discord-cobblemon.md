@@ -13,5 +13,6 @@ Only wild catches made during the contest count. `/givepokemon`, trades, fossils
 
 **Players install nothing.** It works on Fabric (Fabric API) and on NeoForge (Kotlin for Forge) with Cobblemon 1.8 and Minecraft 1.21.1. LuckPerms works through the standard permission APIs.
 
-https://github.com/WhosThatDeveloper/CatchClash
+Modrinth: https://modrinth.com/mod/catchclash
+GitHub: https://github.com/WhosThatDeveloper/CatchClash
 Free and open source (MPL-2.0). Unofficial fan addon, not affiliated with Cobblemon, Nintendo, Game Freak or The Pokémon Company.

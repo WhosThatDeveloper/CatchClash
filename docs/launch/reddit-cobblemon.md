@@ -19,6 +19,8 @@ Only wild catches made with a thrown ball during the contest count. `/givepokemo
 
 Contest types are plain JSON files, with filters by species, type, level and legendaries. Everything else (display, schedule, blacklists, messages, permissions) is configurable.
 
+Modrinth: https://modrinth.com/mod/catchclash
+
 GitHub: https://github.com/WhosThatDeveloper/CatchClash (MPL-2.0)
 
 It's an unofficial fan addon, not affiliated with or endorsed by the Cobblemon team, Nintendo, Game Freak or The Pokémon Company. I'd love to hear contest ideas!

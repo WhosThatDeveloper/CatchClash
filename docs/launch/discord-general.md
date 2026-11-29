@@ -13,5 +13,6 @@ Only real wild catches count. Given, traded, hatched and recaught Pokémon never
 
 **Server-side only**, so players install nothing. There's one jar for NeoForge + Pixelmon, NeoForge + Cobblemon and Fabric + Cobblemon, on Minecraft 1.21.1.
 
-Download and docs: https://github.com/WhosThatDeveloper/CatchClash
+Download: https://modrinth.com/mod/catchclash
+Docs and source: https://github.com/WhosThatDeveloper/CatchClash
 Free and open source (MPL-2.0). It's an unofficial fan addon, not affiliated with Pixelmon, Cobblemon, Nintendo, Game Freak or The Pokémon Company.
