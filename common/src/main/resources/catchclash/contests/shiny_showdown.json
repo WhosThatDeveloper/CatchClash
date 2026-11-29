@@ -1,0 +1,12 @@
+{
+  "name": "Shiny Showdown",
+  "description": "The first trainer to catch a shiny wins. It ends the moment one is caught!",
+  "metric": "shiny",
+  "duration": "1h",
+  "scheduled": false,
+  "end_on_first": true,
+  "color": "pink",
+  "rewards": [
+    { "places": "1", "commands": ["give {player} {ball:master_ball} 1"] }
+  ]
+}

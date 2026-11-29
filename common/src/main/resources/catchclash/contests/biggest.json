@@ -1,0 +1,13 @@
+{
+  "name": "Biggest Catch",
+  "description": "Catch the biggest Pokémon you can find. Size counts, so go big!",
+  "metric": "size",
+  "duration": "20m",
+  "scheduled": true,
+  "color": "yellow",
+  "rewards": [
+    { "places": "1", "commands": ["give {player} {ball:ultra_ball} 10", "give {player} minecraft:diamond 3"] },
+    { "places": "2-3", "commands": ["give {player} {ball:great_ball} 8"] },
+    { "places": "all", "commands": ["give {player} {ball:poke_ball} 5"] }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Big Splash",
+  "description": "The biggest Water type wins. Head for the coast!",
+  "metric": "size",
+  "filter": { "types": ["water"] },
+  "duration": "20m",
+  "scheduled": true,
+  "color": "blue",
+  "rewards": [
+    { "places": "1", "commands": ["give {player} {ball:dive_ball} 10", "give {player} minecraft:heart_of_the_sea 1"] },
+    { "places": "2-3", "commands": ["give {player} {ball:dive_ball} 5"] },
+    { "places": "all", "commands": ["give {player} {ball:poke_ball} 5"] }
+  ]
+}

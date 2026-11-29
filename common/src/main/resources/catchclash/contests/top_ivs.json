@@ -1,0 +1,13 @@
+{
+  "name": "Perfect Specimen",
+  "description": "Catch the Pokémon with the best IVs. Every stat counts.",
+  "metric": "iv_total",
+  "duration": "20m",
+  "scheduled": true,
+  "color": "purple",
+  "rewards": [
+    { "places": "1", "commands": ["give {player} {ball:ultra_ball} 10", "give {player} minecraft:diamond 3"] },
+    { "places": "2-3", "commands": ["give {player} {ball:great_ball} 8"] },
+    { "places": "all", "commands": ["give {player} {ball:poke_ball} 5"] }
+  ]
+}
